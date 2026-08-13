@@ -1,26 +1,12 @@
--- phpMyAdmin SQL Dump
--- version 4.9.0.1
--- https://www.phpmyadmin.net/
---
--- Host: localhost
--- Generation Time: Jul 24, 2019 at 05:18 PM
--- Server version: 10.3.15-MariaDB
--- PHP Version: 7.1.30
+
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 SET AUTOCOMMIT = 0;
 START TRANSACTION;
 SET time_zone = "+00:00";
 
-
-/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
-/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
-/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
-/*!40101 SET NAMES utf8mb4 */;
-
---
 -- Database: `admin-portal`
---
+
 CREATE DATABASE IF NOT EXISTS `admin-portal` DEFAULT CHARACTER SET latin1 COLLATE latin1_swedish_ci;
 USE `admin-portal`;
 
@@ -143,12 +129,12 @@ CREATE TABLE `user_activity` (
 --
 
 INSERT INTO `user_activity` (`id`, `uid`, `activity`, `created`) VALUES
-(1, 1, 'User Registered', '2019-07-04 16:38:20'),
-(2, 1, 'Password Reset Intiated', '2019-07-04 16:40:24'),
-(3, 1, 'Password Reset Intiated', '2019-07-04 16:40:40'),
-(4, 1, 'Password Reset Intiated', '2019-07-04 16:42:58'),
-(5, 1, 'Password Reset Intiated', '2019-07-04 16:51:11'),
-(6, 1, 'Password Updated with Reset Password', '2019-07-04 21:19:56'),
+(1, 1, 'User Registered', '2026-07-04 16:38:20'),
+(2, 1, 'Password Reset Intiated', '2026-07-04 16:40:24'),
+(3, 1, 'Password Reset Intiated', '2026-07-04 16:40:40'),
+(4, 1, 'Password Reset Intiated', '2026-07-04 16:42:58'),
+(5, 1, 'Password Reset Intiated', '2026-07-04 16:51:11'),
+(6, 1, 'Password Updated with Reset Password', '2026-07-04 21:19:56'),
 (7, 1, 'Password Reset Intiated', '2019-07-04 21:23:00'),
 (8, 1, 'Password Updated with Reset Password', '2019-07-04 21:23:48'),
 (9, 2, 'User LogOut', '2019-07-05 19:49:13'),
@@ -367,7 +353,3 @@ ALTER TABLE `user_info`
 ALTER TABLE `user_permission`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 COMMIT;
-
-/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
-/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
-/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
